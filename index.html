@@ -11,7 +11,15 @@
         padding: 0;
         box-sizing: border-box;
         font-family: Arial, Helvetica, sans-serif;
-        color: white;
+
+    }
+    .top{
+display: flex   ;
+justify-content: center;
+align-items: center;
+width: 100vw;
+height: 100vh;
+        background: rgba(0, 0, 0, 0.2);
 
     }
     .main{
@@ -20,9 +28,11 @@
         flex-direction: column;
         gap: 50px;
         align-items: center;
-        width: 100vw;
-        height: 100vh;
+        width: 30%;
+        height: 90%;
+        border-radius: 7rem;
         background: rgba(0, 0, 0, 0.8);
+        color: white;
 
     }
     h1{
@@ -58,19 +68,22 @@
         }
 
     </script>
-    <div class="main">
-        <h1>Tip calculator</h1>
+    <div class="top">
+
+        <div class="main">
+            <h1>Tip calculator</h1>
         <input type="number" name="amt" id="amt" placeholder="Amount">
         <div class="btns">
             <button onclick="addtop(10)">10%</button>
             <button onclick="addtop(15)">15%</button>
             <button onclick="addtop(25)">25%</button>
         </div>
-
+        
         <div>
             <h2>You Pay: <span id="total"> </span></h2>
         </div>
     </div>
-   
+    
+</div>
 </body>
 </html>
